@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QML Fraud Detection</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">QML Fraud Detection</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#dataset">Dataset</a></li>
+        <li><a href="#qml-model">QML Model</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#demo">Live Demo</a></li>
+        <li><a href="#visualizer">Visualizer</a></li>
+        <li><a href="#usecases">Use Cases</a></li>
+        <li><a href="#techstack">Tech Stack</a></li>
+        <li><a href="#download">Download</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="section hero">
+    <h2>Anomaly Detection in Transaction Data using Quantum Machine Learning</h2>
+    <p>Revolutionizing financial fraud detection with Quantum-powered AI.</p>
+    <button onclick="document.getElementById('demo').scrollIntoView({behavior:'smooth'})">Try Demo</button>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About</h2>
+    <p>Financial fraud causes billions in losses every year. Traditional ML methods struggle with complex patterns. Quantum Machine Learning (QML) leverages quantum circuits to capture subtle anomalies efficiently.</p>
+  </section>
+
+  <!-- Dataset -->
+  <section id="dataset" class="section">
+    <h2>Dataset</h2>
+    <p>Preview of transactions from our dataset:</p>
+    <table>
+      <tr><th>ID</th><th>Amount ($)</th><th>Location</th><th>Category</th><th>Status</th></tr>
+      <tr><td>TXN001</td><td>250</td><td>New York</td><td>Shopping</td><td>Fraud</td></tr>
+      <tr><td>TXN002</td><td>5000</td><td>Paris</td><td>Travel</td><td>Fraud</td></tr>
+      <tr><td>TXN003</td><td>7800</td><td>London</td><td>Transfer</td><td>Fraud</td></tr>
+      <tr><td>TXN004</td><td>15000</td><td>Unknown</td><td>Investment</td><td>Fraud</td></tr>
+      <tr><td>TXN005</td><td>900</td><td>Delhi</td><td>Food</td><td>Safe</td></tr>
+    </table>
+  </section>
+
+  <!-- QML Model -->
+  <section id="qml-model" class="section">
+    <h2>QML Model</h2>
+    <p>Our QML model uses variational quantum circuits with parameterized gates to classify fraud vs non-fraud transactions. Implemented with Qiskit and PennyLane.</p>
+    <img src="https://qiskit.org/textbook/ch-demos/images/quantum-circuit.png" alt="Quantum Circuit" class="responsive-img">
+  </section>
+
+  <!-- Results -->
+  <section id="results" class="section">
+    <h2>Results</h2>
+    <canvas id="resultsChart"></canvas>
+  </section>
+
+  <!-- Live Demo -->
+  <section id="demo" class="section">
+    <h2>Fraud Detection Live Demo</h2>
+    <form id="fraud-form">
+      <input type="number" id="amount" placeholder="Transaction Amount ($)" required>
+      <input type="number" id="avgAmount" placeholder="Customer Average Amount ($)" required>
+      <input type="number" id="balance" placeholder="Customer Current Balance ($)" required>
+      <input type="text" id="location" placeholder="Location" required>
+      <button type="submit">Check Transaction</button>
+    </form>
+    <p id="fraud-result"></p>
+  </section>
+
+  <!-- Visualizer -->
+  <section id="visualizer" class="section">
+    <h2>QML Visualizer</h2>
+    <p>Simulated quantum circuit showing anomaly detection encoding:</p>
+    <pre id="qmlCircuit">
+H ──●────
+    │
+X ──┼────
+    │
+H ──●────
+    </pre>
+  </section>
+
+  <!-- Use Cases -->
+  <section id="usecases" class="section">
+    <h2>Fraud Detection Use Cases</h2>
+    <div class="usecase">
+      <h3>1. Credit Card Fraud</h3>
+      <p>A hacker tries small test charges before draining an account. QML detects unusual transaction velocity patterns faster than classical ML.</p>
+    </div>
+    <div class="usecase">
+      <h3>2. Insurance Fraud</h3>
+      <p>Fake claims are submitted using stolen identities. QML identifies anomalies in claim frequency across regions.</p>
+    </div>
+    <div class="usecase">
+      <h3>3. E-commerce Fraud</h3>
+      <p>Unusual bulk purchases or account takeovers can be detected in near real-time using QML-based anomaly detection.</p>
+    </div>
+  </section>
+
+  <!-- Tech Stack -->
+  <section id="techstack" class="section">
+    <h2>Tech Stack</h2>
+    <ul>
+      <li>Frontend: HTML, CSS, JavaScript</li>
+      <li>Quantum Frameworks: Qiskit, PennyLane</li>
+      <li>Visualization: Chart.js</li>
+      <li>Deployment: GitHub Pages</li>
+    </ul>
+  </section>
+
+  <!-- Download -->
+  <section id="download" class="section">
+    <h2>Download Project Report</h2>
+    <a href="project-report.pdf" download class="download-btn">📄 Download PDF</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="section">
+    <h3>Developed by TEAM PIRATES</h3>
+  </footer>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="contactResponse"></p>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
